@@ -1,4 +1,9 @@
 const enServices = {
+  'beiluo-api': {
+    name: "Beiluo API",
+    description: "A hosted gateway for developers to call AI models using OpenAI-compatible, Anthropic Messages, and Gemini APIs. Usage is metered.",
+    tags: ["API", "AI models"],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'Powerful conversational AI assistant by OpenAI for answering questions, writing, coding and more',

@@ -1,4 +1,9 @@
 const koServices = {
+  'beiluo-api': {
+    name: "Beiluo API",
+    description: "OpenAI 호환 API, Anthropic Messages API, Gemini API로 여러 AI 모델을 호출하는 개발자용 게이트웨이입니다. 사용량에 따라 요금이 부과됩니다.",
+    tags: ["API", "AI 모델"],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAI의 강력한 대화형 AI 어시스턴트, 질문 응답, 작성, 프로그래밍 등',

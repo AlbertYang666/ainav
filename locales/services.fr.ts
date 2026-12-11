@@ -1,4 +1,9 @@
 const frServices = {
+  'beiluo-api': {
+    name: "Beiluo API",
+    description: "Passerelle pour développeurs donnant accès à plusieurs modèles via les API compatibles avec OpenAI, Anthropic Messages et Gemini. Facturation à l’usage.",
+    tags: ["API", "Modèles d’IA"],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'Assistant IA conversationnel puissant par OpenAI pour répondre aux questions, écrire, coder et plus',
