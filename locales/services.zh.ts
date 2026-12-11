@@ -1,4 +1,9 @@
 const zhServices = {
+  'beiluo-api': {
+    name: "北洛API",
+    description: "面向开发者的多模型 API 网关，支持 OpenAI 兼容接口、Anthropic Messages 和 Gemini 接口，按用量计费。",
+    tags: ["API", "大模型"],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAI 开发的强大对话式 AI 助手，可以回答问题、写作、编程等',

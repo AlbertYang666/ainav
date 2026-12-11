@@ -1,4 +1,9 @@
 const jaServices = {
+  'beiluo-api': {
+    name: "Beiluo API",
+    description: "OpenAI 互換、Anthropic Messages、Gemini の各 API で複数の AI モデルを呼び出せる開発者向けゲートウェイ。従量課金制。",
+    tags: ["API", "AI モデル"],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAIによる強力な対話型AIアシスタント、質問応答、ライティング、プログラミングなど',

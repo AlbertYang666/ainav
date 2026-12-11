@@ -1024,5 +1024,15 @@
     "language": [
       "en"
     ]
+  },
+  {
+    "id": "beiluo-api",
+    "url": "https://beiluoxi.xyz/",
+    "category": "coding",
+    "featured": false,
+    "pricing": "paid",
+    "language": [
+      "zh"
+    ]
   }
 ]
