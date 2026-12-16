@@ -159,6 +159,11 @@ const jaServices = {
     description: 'Webアプリに対してテストジャーニーを実行し、レビュー用の証跡を取得するAI支援ブラウザQA CLI。CLIパッケージは無料ですが、設定したAIプロバイダーの利用料が発生する場合があります。',
     tags: ["ブラウザテスト","QA","CLI"],
   },
+  'health-vietnam': {
+    name: 'Health Vietnam',
+    description: '15言語対応の無料エビデンスベース健康リファレンスディレクトリ。5つのAI Agent Skills（SKILL.md）、認証不要のリモートMCPサーバー（https://healthvietnam.com/mcp）、16の主要（Web版計41）ブラウザ完結型臨床計算ツールを提供（情報提供目的・非診断）。',
+    tags: ["健康リファレンス","MCP","Agent Skills"],
+  },
 };
 
 export default jaServices;

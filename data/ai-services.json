@@ -1024,5 +1024,19 @@
     "language": [
       "en"
     ]
+  },
+  {
+    "id": "health-vietnam",
+    "url": "https://github.com/healthvietnam/healthvietnam.com",
+    "category": "education",
+    "featured": false,
+    "pricing": "free",
+    "language": [
+      "en",
+      "zh",
+      "fr",
+      "ja",
+      "ko"
+    ]
   }
 ]

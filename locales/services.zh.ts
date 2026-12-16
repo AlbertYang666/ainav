@@ -499,6 +499,11 @@ const zhServices = {
     description: 'AI 辅助的浏览器质量保障命令行工具，可针对 Web 应用运行测试旅程并捕获证据供审查。CLI 软件包免费，但配置的 AI 提供商可能收取使用费。',
     tags: ["浏览器测试","质量保障","命令行"],
   },
+  'health-vietnam': {
+    name: 'Health Vietnam',
+    description: '免费的 15 语言循证健康参考目录，提供 5 个可安装 AI Agent 技能（SKILL.md）、免认证远程 MCP 服务器（https://healthvietnam.com/mcp）以及 16 个核心（网页端共 41 个）本地隐私临床计算器（仅供科普参考、非医疗诊断）。',
+    tags: ["健康科普","MCP","Agent 技能"],
+  },
 };
 
 export default zhServices;
