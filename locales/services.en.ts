@@ -499,6 +499,11 @@ const enServices = {
     description: 'AI-assisted browser QA CLI that runs journeys against web apps and captures evidence for review. The CLI package is free; configured AI providers may charge for usage.',
     tags: ["Browser QA","Testing","CLI"],
   },
+  'health-vietnam': {
+    name: 'Health Vietnam',
+    description: 'Free 15-language evidence-based health reference directory with 5 installable AI Agent Skills (SKILL.md), a zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 core (41 web) browser-private clinical calculators (informational, non-diagnostic).',
+    tags: ["Health Reference","MCP","Agent Skills"],
+  },
 };
 
 export default enServices;

@@ -159,6 +159,11 @@ const frServices = {
     description: "CLI d'assurance qualité assistée par IA qui exécute des parcours sur des applications web et collecte des preuves à examiner. Le paquet CLI est gratuit, mais les fournisseurs d'IA configurés peuvent facturer l'utilisation.",
     tags: ["Tests navigateur","Assurance qualité","CLI"],
   },
+  'health-vietnam': {
+    name: 'Health Vietnam',
+    description: "Répertoire de santé multilingue gratuit en 15 langues avec 5 Agent Skills installables (SKILL.md), un serveur MCP distant sans authentification (https://healthvietnam.com/mcp) et 16 calculateurs cliniques principaux (41 outils web) exécutés localement dans le navigateur (à titre informatif, non diagnostique).",
+    tags: ["Référence Santé","MCP","Agent Skills"],
+  },
 };
 
 export default frServices;

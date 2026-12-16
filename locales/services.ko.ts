@@ -159,6 +159,11 @@ const koServices = {
     description: '웹 앱에서 테스트 여정을 실행하고 검토용 증거를 수집하는 AI 지원 브라우저 QA CLI입니다. CLI 패키지는 무료이지만 설정한 AI 제공업체에서 사용료를 부과할 수 있습니다.',
     tags: ["브라우저 테스트","QA","CLI"],
   },
+  'health-vietnam': {
+    name: 'Health Vietnam',
+    description: '5개의 설치형 AI Agent Skills(SKILL.md), 무인증 원격 MCP 서버(https://healthvietnam.com/mcp), 16개 핵심(웹 총 41개) 브라우저 로컬 임상 계산기를 제공하는 무료 15개 언어 근거 기반 건강 정보 디렉터리(정보 제공용, 비진단).',
+    tags: ["건강 정보","MCP","Agent Skills"],
+  },
 };
 
 export default koServices;
