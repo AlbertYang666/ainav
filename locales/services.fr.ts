@@ -1,4 +1,9 @@
 const frServices = {
+  sealedin: {
+    name: 'SealedIn',
+    description: 'Privacy-focused AI router with no account, email or registration required, offering uncensored models and abliterated routes. Its free public MCP endpoint exposes model discovery, prices and API documentation without an API key; inference is separate and prepaid.',
+    tags: ['Privacy', 'AI Router', 'No Registration', 'Uncensored', 'Abliterated', 'MCP'],
+  },
   chatgpt: {
     name: 'ChatGPT',
     description: 'Assistant IA conversationnel puissant par OpenAI pour répondre aux questions, écrire, coder et plus',
