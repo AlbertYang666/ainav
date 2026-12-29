@@ -1,4 +1,5 @@
 const jaServices = {
+  lobbyclip: {"name": "LobbyClip", "description": "2枚の写真から友人、カップル、ペット向けのHotel Lobby風AIデュオ動画を作成。動画生成は都度払い、写真レイアウトのプレビューは無料。対象Googleアカウントに条件付きで生涯1回の3秒・480p試用を提供。", "tags": ["AI video", "photo to video"]},
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAIによる強力な対話型AIアシスタント、質問応答、ライティング、プログラミングなど',
