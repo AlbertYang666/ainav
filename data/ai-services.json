@@ -1,4 +1,5 @@
 [
+  {"id": "lobbyclip", "url": "https://www.lobbyclip.com/", "category": "video", "featured": false, "pricing": "paid", "language": ["en", "zh", "es", "pt", "fr"]},
   {
     "id": "chatgpt",
     "url": "https://chat.openai.com",
