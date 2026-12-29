@@ -1,4 +1,5 @@
 const zhServices = {
+  lobbyclip: {"name": "LobbyClip", "description": "将两张照片制作成朋友、情侣或宠物的 Hotel Lobby 风格 AI 双人视频。视频生成为一次性付费，照片排版预览免费；符合条件的 Google 账号可在试用时段享有一次终身 3 秒、480p 试用，受可用性限制。", "tags": ["AI video", "photo to video"]},
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAI 开发的强大对话式 AI 助手，可以回答问题、写作、编程等',

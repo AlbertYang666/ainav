@@ -1,4 +1,5 @@
 const koServices = {
+  lobbyclip: {"name": "LobbyClip", "description": "두 장의 사진으로 친구, 커플, 반려동물의 Hotel Lobby 스타일 AI 듀오 영상을 만듭니다. 영상 생성은 일회성 결제이며 사진 배치 미리보기는 무료입니다. 대상 Google 계정에는 조건부 평생 1회 3초 480p 체험이 제공됩니다.", "tags": ["AI video", "photo to video"]},
   chatgpt: {
     name: 'ChatGPT',
     description: 'OpenAI의 강력한 대화형 AI 어시스턴트, 질문 응답, 작성, 프로그래밍 등',
