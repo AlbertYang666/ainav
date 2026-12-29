@@ -1,4 +1,5 @@
 const enServices = {
+  lobbyclip: {"name": "LobbyClip", "description": "Turn two photos into a Hotel Lobby-style AI duo video for friends, couples and pets. Paid video generation with free photo-layout previews and one conditional lifetime 3-second, 480p Google-account trial.", "tags": ["AI video", "photo to video"]},
   chatgpt: {
     name: 'ChatGPT',
     description: 'Powerful conversational AI assistant by OpenAI for answering questions, writing, coding and more',
