@@ -44,6 +44,11 @@ const jaServices = {
     description: 'プロフェッショナルなAI動画生成・編集プラットフォーム',
     tags: ['動画', '編集'],
   },
+  genplenty: {
+    name: 'GenPlenty',
+    description: '画像をアップロードし、被写体やカメラの動きをテキストで指定して短い動画を生成',
+    tags: ['動画', '画像から動画'],
+  },
   elevenlabs: {
     name: 'ElevenLabs',
     description: '高品質のAI音声合成ツール',

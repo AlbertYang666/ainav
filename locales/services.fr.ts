@@ -44,6 +44,11 @@ const frServices = {
     description: 'Plateforme professionnelle de génération et d\'édition vidéo IA',
     tags: ['Vidéo', 'Édition'],
   },
+  genplenty: {
+    name: 'GenPlenty',
+    description: 'Animez une image en décrivant le mouvement du sujet ou de la caméra',
+    tags: ['Vidéo', 'Image en vidéo'],
+  },
   elevenlabs: {
     name: 'ElevenLabs',
     description: 'Outil de synthèse vocale IA de haute qualité',

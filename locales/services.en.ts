@@ -44,6 +44,11 @@ const enServices = {
     description: 'Professional AI video generation and editing platform',
     tags: ['Video', 'Editing'],
   },
+  genplenty: {
+    name: 'GenPlenty',
+    description: 'Animate a still image with a prompt describing subject or camera movement',
+    tags: ['Video', 'Image to video'],
+  },
   elevenlabs: {
     name: 'ElevenLabs',
     description: 'High-quality AI voice synthesis tool',

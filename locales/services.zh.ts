@@ -44,6 +44,11 @@ const zhServices = {
     description: '专业的 AI 视频生成和编辑平台',
     tags: ['视频', '编辑'],
   },
+  genplenty: {
+    name: 'GenPlenty',
+    description: '上传图片，用文字描述主体动作或镜头运动来生成短视频',
+    tags: ['视频', '图生视频'],
+  },
   elevenlabs: {
     name: 'ElevenLabs',
     description: '高质量 AI 语音合成工具',
