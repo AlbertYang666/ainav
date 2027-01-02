@@ -94,6 +94,17 @@
     ]
   },
   {
+    "id": "genplenty",
+    "url": "https://genplenty.com/",
+    "category": "video",
+    "featured": false,
+    "pricing": "paid",
+    "language": [
+      "zh",
+      "en"
+    ]
+  },
+  {
     "id": "elevenlabs",
     "url": "https://elevenlabs.io",
     "category": "voice",

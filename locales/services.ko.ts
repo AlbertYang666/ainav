@@ -44,6 +44,11 @@ const koServices = {
     description: '전문적인 AI 비디오 생성 및 편집 플랫폼',
     tags: ['비디오', '편집'],
   },
+  genplenty: {
+    name: 'GenPlenty',
+    description: '이미지를 올리고 피사체나 카메라의 움직임을 글로 설명해 짧은 영상을 만드세요',
+    tags: ['동영상', '이미지를 동영상으로 변환'],
+  },
   elevenlabs: {
     name: 'ElevenLabs',
     description: '고품질 AI 음성 합성 도구',
